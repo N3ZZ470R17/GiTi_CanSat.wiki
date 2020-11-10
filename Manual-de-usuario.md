@@ -50,17 +50,3 @@ _Captura No. 2: Ventana Aceleraciones_
 
 > _Nuevamente con 4 opciones correspondientes a sus ejes **x, y, z** y la aceleración **total**._
 
-***
-
-### Vista general en la muestra de captura de datos 
-Cada una de ellas mostrará de la siguiente forma la información:
-
-* `TIPO_DE_DATO`: El ítem que seleccionó en la ventana anterior. + `VALOR_DATO`: El dato que arrojó el sensor del ítem seleccionado anteriormente con su respectiva unidad de medida.
-> _En el caso de `ACELERACIÓN` es de metros sobre segundo al cuadrado (`m/s^2`)._
-> _En el caso de `HUMEDAD` se realiza con porcentaje (`%`)._
-> _En el caso de `PRESIÓN` es de Pascales (`Pa`)._
-> _En el caso de ^TEMPERATURA` es de grados Celsius (`°C`)._
-* Gráfica de `TIPO_DE_DATO` VS `TIEMPO` en tiempo real.
-* `VALOR_LATITUD`: Coordenada arrojada por el sensor GPS del pico satélite.
-* `VALOR_LONGITUD`: Coordenada arrojada por el sensor GPS del pico satélite.
-* `VALOR_ALTURA`: Valor de la altura donde se encuentra el pico satélite (arrojado por el sensor del mismo) medido en _metros_ (_m_).
