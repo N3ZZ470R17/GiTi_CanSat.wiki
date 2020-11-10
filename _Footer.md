@@ -1,1 +1,1 @@
-Hecho por: ledkrahard, pedrozzzky & N3ZZ470R17 (N7)
+Hecho por: ledkrahard (@IngPaoloT), pedrozzky & N3ZZ470R17 (N7)
