@@ -26,6 +26,12 @@ El software requiere de los siguientes programas para lograr su ejecución:
 Ya con los requisitos resueltos, la instalación consta de descargar el repositorio a cualquier carpeta de la estación terrena donde se va a trabajar y ejecutar en Python así (_ya con el atributo de ejecución añadido_): `python Principal.py`
 > Para evitar errores en la conexión de base de datos, es necesario crearlo desde la shell de MySQL o en el entorno web (_**phpMyAdmin**_) con los datos que se encuentran (o modifiquen) en `CapturaDB.py`.
 
+_Por defecto es_:
+> * Usuario: `datarev`
+> * Pwd: `cansat202`
+> * Host: `localhost`
+> * BD: `datosCansat`
+
 ***
 
 ## Primer vistazo a la interfaz gráfica
