@@ -15,3 +15,6 @@ Proponer una plataforma de monitoreo para llevar a cabo procesos de telemetría 
 * Los datos recolectados son graficados y actualizados en tiempo real, por ende, no se pueden modificar
 * Los datos deben ser lo más precisos posible
 * Los datos y gráficas mostradas en la estación terrena deben ser reales, es decir, los recolectados por el Cansat
+
+## Plataforma de Usuario
+* **Interfaces de usuario:** la interfaz con el usuario consistirá en un conjunto de ventanas con botones, campos de textos y gráficas las cuales serán visualizadas por medio de la pantalla de la estación terrena.
